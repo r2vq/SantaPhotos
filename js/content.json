@@ -183,6 +183,22 @@
           "body": "Olympics. We'd never make it to the real olympics so we thought we'd honour the big stars from this year's."
         }
       ]
+    },
+    {
+      "id": "year2025",
+      "title": "2025",
+      "photos": [
+        {
+          "image": "img/202501.png",
+          "alt": "",
+          "body": "Nobody showed up to this year's Santa photo for some reason."
+        },
+        {
+          "image": "img/202502.png",
+          "alt": "",
+          "body": "I still only see Santa..."
+        }
+      ]
     }
   ]
 }
