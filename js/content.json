@@ -199,6 +199,17 @@
           "body": "I still only see Santa..."
         }
       ]
+    },
+    {
+      "id": "year2026",
+      "title": "2026",
+      "photos": [
+        {
+          "image": "img/202601.png",
+          "alt": "",
+          "body": "Obtuse, rubber goose, green moose, guava juice\nGiant snake, birthday cake, large fries, chocolate shake"
+        }
+      ]
     }
   ]
 }
